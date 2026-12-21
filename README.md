@@ -1,5 +1,4 @@
-# students-performance-eda
-Exploratory data analysis of students' exam scores using Python
+
 # Students Performance - Exploratory Data Analysis
 
 ## Goal
@@ -9,14 +8,13 @@ relate to students' exam scores.
 ## Dataset
 Students Performance in Exams (Kaggle): 1000 students, 8 columns.
 Link: https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
-
 ## Tools
 Python, pandas, Matplotlib, Plotly
 
 ## How to Run
 1. Download the dataset from the link above.
 2. Open the notebook in Google Colab.
-3. Upload `StudentsPerformance.csv` to the `sample_data` folder.
+3. Upload `StudentsPerformance.csv` to Colab's `/content` folder (the default upload location).
 4. Run all cells.
 
 ## Key Findings
@@ -25,7 +23,7 @@ Python, pandas, Matplotlib, Plotly
 - Higher parental education is generally linked to higher scores.
 - Reading and writing scores are very strongly correlated (r = 0.95).
 ## What I Learned 
-In this project, I learned how to import, clean, analyze and visualize data , I also gained good experience in using Python for data analysis.
+In this project, I learned how to import, clean, analyze and visualize data. I also gained good experience in using Python for data analysis.
 
 ## Author
 Shahed Alomari
